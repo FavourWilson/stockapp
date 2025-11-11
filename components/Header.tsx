@@ -3,7 +3,6 @@ import Link from 'next/link'
 import React from 'react'
 import NavItem from './NavItem'
 import { UserDropDown } from './userDropdown'
-import { useRouter } from 'next/navigation'
 
 const Header = () => {
 
